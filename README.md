@@ -2,4 +2,4 @@
 
 Public pages for the PCKR iPhone app.
 
-- [Privacy policy](https://s31teg.github.io/pckr-site/privacy.html)
+- [Privacy policy](https://ctrl-alt-del-ltd.github.io/pckr-site/privacy.html)
